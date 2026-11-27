@@ -1,0 +1,14 @@
+title: Ramdin Mawia
+email: ramdinm@gmail.com
+description: Mathematician, Indian Statistical Institute, Bangalore Centre
+
+# Top navigation tabs (in display order)
+nav:
+  - title: Home
+    url: /
+  - title: Research
+    url: /research/
+  - title: Teaching
+    url: /teaching/
+  - title: Non-mathematical
+    url: /non-mathematical/
