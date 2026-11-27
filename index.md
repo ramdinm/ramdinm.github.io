@@ -17,6 +17,6 @@ Here are links to some of my lecture notes from recent courses:
 - [Distribution of Primes](https://drive.google.com/file/d/1RmIj0PMUDnMckx9sMr8Cx7pNcjArDKuo/view?usp=drive_link) — Number Theory (MMath First Year)
 - [Ramification Theory](https://drive.google.com/file/d/1TVSilY-luI4idDVoiGrDJ_PmZvpTbnls/view?usp=drive_link) — Algebraic Number Theory (BMath Third Year)
 - [The Pigeonhole Principle](https://drive.google.com/file/d/17hTW4-dhXyAoRRWvGe1DUa9NePU_vKzh/view?usp=drive_link) — Number Theory (BMath & MMath First Year)
-- [Adèles and Idèles] (https://mega.nz/file/YwoRmBLL#oWlRCAA3VPnyWVKqR-i5vDspitlBVw37t_COGmkQzg8) -- Number Theory (MMath First Year)
+- [Adèles and Idèles](https://mega.nz/file/YwoRmBLL#oWlRCAA3VPnyWVKqR-i5vDspitlBVw37t_COGmkQzg8) -- Number Theory (MMath First Year)
 
 They are not particularly well taken care of, so please use them at your own risk (and peril!).
