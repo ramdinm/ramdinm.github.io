@@ -6,14 +6,17 @@ permalink: /
 
 Welcome to my home page. I am a mathematician at the Indian Statistical Institute, Bangalore Centre. My research interests lie mainly in Number Theory.
 
-- **Email:** your-email@isibang.ac.in
+- **Email:** ramdinm@isibang.ac.in
 - **CV:** [Download PDF](/assets/pdfs/cv.pdf)
 
 ## Lecture Notes
 
 Here are links to some of my lecture notes from recent courses:
 
-- [Binary Quadratic Forms](/assets/pdfs/binary-quadratic-forms.pdf) — Elementary Number Theory (BMath First Year)
-- [Distribution of Primes](/assets/pdfs/distribution-of-primes.pdf) — Number Theory (MMath First Year)
-- [Ramification Theory](/assets/pdfs/ramification-theory.pdf) — Algebraic Number Theory (BMath Third Year)
-- [The Pigeonhole Principle](/assets/pdfs/pigeonhole-principle.pdf) — Number Theory (BMath & MMath First Year)
+- [Binary Quadratic Forms](https://drive.google.com/file/d/1PhCzXSCp8mQ7kPXTDZLzpWmmdEucDlFn/view?usp=drive_link) — Elementary Number Theory (BMath First Year)
+- [Distribution of Primes](https://drive.google.com/file/d/1RmIj0PMUDnMckx9sMr8Cx7pNcjArDKuo/view?usp=drive_link) — Number Theory (MMath First Year)
+- [Ramification Theory](https://drive.google.com/file/d/1TVSilY-luI4idDVoiGrDJ_PmZvpTbnls/view?usp=drive_link) — Algebraic Number Theory (BMath Third Year)
+- [The Pigeonhole Principle](https://drive.google.com/file/d/17hTW4-dhXyAoRRWvGe1DUa9NePU_vKzh/view?usp=drive_link) — Number Theory (BMath & MMath First Year)
+- [Adèles and Idèles] (https://mega.nz/file/YwoRmBLL#oWlRCAA3VPnyWVKqR-i5vDspitlBVw37t_COGmkQzg8) -- Number Theory (MMath First Year)
+
+They are not particularly well taken care of, so please use them at your own risk (and peril!).
