@@ -13,4 +13,4 @@ permalink: /teaching/
 ## Past Courses
 - **Elementary Representation Theory of Lie Groups and Lie Algebras** — NEHU (2020)
 - **IACS** — Course details
-- - [Past $-\infty$ (Université Lille 1, 2012–2015)](/teaching/past/)
+- [Past $-\infty$ (Université Lille 1, 2012–2015)](/teaching/past/)
