@@ -4,13 +4,13 @@ title: Home
 permalink: /
 ---
 <div class="profile-row">
-  <img src="/assets/images/photo.jpg" alt="Ramdin Mawia" class="profile-photo">
   <div>
     Welcome to my home page. I am a mathematician at the Indian Statistical Institute, Bangalore Centre. My research interests lie mainly in Number Theory.
     <br><br>
     <strong>Email:</strong> ramdinm@isibang.ac.in<br>
     <strong>CV:</strong> <a href="/assets/pdfs/cv.pdf">Download PDF</a>
   </div>
+    <img src="/assets/images/photo.jpg" alt="Ramdin Mawia" class="profile-photo">
 </div>
 
 ## Lecture Notes
