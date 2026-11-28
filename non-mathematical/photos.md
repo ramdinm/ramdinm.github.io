@@ -88,4 +88,24 @@ A few photographs from places I have lived, visited, and wandered through, in no
     </figcaption>
   </figure>
 
+    <figure class="photo-card photo-side">
+    <a href="/assets/images/statues.jpg" target="_blank" rel="noopener">
+      <img src="/assets/images/statues.jpg" alt="Short description of photo 1" loading="lazy">
+    </a>
+    <figcaption>
+      <span class="photo-meta">Bourgeois, 2026</span>
+      <p>What if Rodin was actually one of them?</p>
+    </figcaption>
+  </figure>
+
+    <figure class="photo-card photo-side">
+    <a href="/assets/images/rocktree.jpg" target="_blank" rel="noopener">
+      <img src="/assets/images/rocktree.jpg" alt="Short description of photo 1" loading="lazy">
+    </a>
+    <figcaption>
+      <span class="photo-meta">Rooted, 2025</span>
+      <p>What you think of me does not really matter.</p>
+    </figcaption>
+  </figure>
+
 </div>
