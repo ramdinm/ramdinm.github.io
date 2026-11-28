@@ -1,0 +1,48 @@
+---
+layout: default
+title: CV
+permalink: /cv/
+---
+
+<p class="back-link">
+  <a href="{{ '/' | relative_url }}">← Back to Home</a>
+</p>
+
+# Curriculum Vitae
+
+## Positions
+
+- **Present** — Indian Statistical Institute, Bangalore Centre.
+- **2021** — Visiting Faculty / Lecturer, Indian Statistical Institute, Kolkata.
+- **2012 – 2015** — *Moniteur* and *ATER* (*Attaché temporaire d'enseignement et de recherche*), Université Lille 1.
+<!-- Add or edit positions above as needed. -->
+
+## Education
+
+- **Ph.D. in Mathematics** — Institution, Year.
+  *Thesis:* Title here. *Advisor:* Advisor Name.
+- **M.Sc. / M.Math** — Institution, Year.
+- **B.Sc. / B.Math** — Institution, Year.
+
+## Research Interests
+
+Analytic and algebraic number theory.
+
+## Languages
+
+Regarding languages, here are my self-evaluations of my fluency in the languages I have indicated in my CV (on a scale of 6):
+
+1. **Mizo** <span class="cv-score">6 / 6</span>  
+   My mother tongue is Mizo.
+2. **English** <span class="cv-score">5 / 6</span>  
+   I can read, write and converse in English at a professional level.
+3. **French** <span class="cv-score">4.5 / 6</span>  
+   I am less fluent in French, but I continue to use it for reading novels (Balzac, Maupassant, Flaubert ...), mathematics, and more.
+4. **German** <span class="cv-score">2 / 6</span>  
+   I can, and do, read mathematics textbooks in German, although some sentence patterns continue to confuse me. I have never tried to speak it.
+5. **Hindi** <span class="cv-score">0.5 / 6</span>  
+   I can somewhat fluently but incorrectly speak Hindi; although I have to use it for most transactions in the market, my knowledge of Hindi is unlikely to improve anytime soon.
+6. **Chinese** <span class="cv-score">0.5 / 6</span>  
+   My knowledge of Chinese is somewhat theoretical and impractical; I may understand some poetical terms, but the simpler and everyday expressions are not all familiar to me; it is however improving due to my interest in Chinese dramas.
+7. **Bangla** <span class="cv-score">0 / 6</span>  
+   When people speak Bangla, I can sometimes correctly guess the meaning, and I know a few very short expressions. However, this does not count as knowledge at all.
