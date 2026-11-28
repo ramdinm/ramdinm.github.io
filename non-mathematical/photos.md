@@ -10,7 +10,7 @@ permalink: /non-mathematical/photos/
 
 # Photos
 
-A few photographs from places I have lived, visited, and wandered through, in no particular order.
+A few photographs from places I have lived, visited, and wandered through, in no particular order. Undisclosed locations.
 
 <div class="photo-gallery">
 
@@ -23,8 +23,8 @@ A few photographs from places I have lived, visited, and wandered through, in no
       <img src="/assets/images/Laigle2.jpg" alt="Short description of photo 2" loading="lazy">
     </a>
     <figcaption>
-      <span class="photo-meta"> </span>
-      <p>L'aigle, 2026.</p>
+      <span class="photo-meta"> L'aigle, 2026</span>
+      <p>I can't say the people living nearby don't worship it as a god.</p>
     </figcaption>
   </figure>
 
@@ -33,8 +33,8 @@ A few photographs from places I have lived, visited, and wandered through, in no
       <img src="/assets/images/cats.jpg" alt="Short description of photo 2" loading="lazy">
     </a>
     <figcaption>
-      <span class="photo-meta"> </span>
-      <p>The many cats of Kolkata, 2019.</p>
+      <span class="photo-meta"> The many cats of Kolkata, 2019. </span>
+      <p>Did the cats belong to me, or I belonged to the cats?</p>
     </figcaption>
   </figure>
 
@@ -43,8 +43,8 @@ A few photographs from places I have lived, visited, and wandered through, in no
       <img src="/assets/images/bhutan.jpg" alt="Short description of photo 2" loading="lazy">
     </a>
     <figcaption>
-      <span class="photo-meta"></span>
-      <p>Climbing high.</p>
+      <span class="photo-meta">Climbing high, 2019.</span>
+      <p>But not falling.</p>
     </figcaption>
   </figure>
 
@@ -53,8 +53,8 @@ A few photographs from places I have lived, visited, and wandered through, in no
       <img src="/assets/images/pottery.jpg" alt="Short description of photo 2" loading="lazy">
     </a>
     <figcaption>
-      <span class="photo-meta"></span>
-      <p>Pottery.</p>
+      <span class="photo-meta">Pottery, 2017.</span>
+      <p>What if they didn't exist?</p>
     </figcaption>
   </figure>
 
