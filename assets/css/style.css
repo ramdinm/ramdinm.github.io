@@ -188,12 +188,7 @@ blockquote, .callout {
 }
 
 /* Profile Section */
-.profile-row {
-  display: flex;
-  gap: 2rem;
-  align-items: flex-start;
-  margin-bottom: 2.25rem;
-}
+
 
 
 /* Profile Photo (floated right with text wrapping around) */
@@ -213,12 +208,6 @@ h2 {
 }
 
 
-/* Stack neatly on mobile screens */
-@media (max-width: 600px) {
-  .profile-row {
-    flex-direction: column;
-  }
-}
 
 
 /* Pill Links (for PDF, arXiv, Notes) */
@@ -298,10 +287,13 @@ details p {
 }
 
 @media (max-width: 640px) {
-  body { font-size: 17px; }
+  body { font-size: 16px; }
+  .container { padding: 0 1rem; }
+  ul, ol { padding-left: 1.15rem; }
+  li { overflow-wrap: anywhere; }
   .profile-photo {
     float: right;
-    width: 120px;                    /* Smaller so text has room to wrap beside it */
-    margin: 0.25rem 0 0.75rem 1rem;  /* Removes the 22% right margin on narrow screens */
+    width: 105px;
+    margin: 0.25rem 0 0.75rem 0.85rem;
   }
 }
