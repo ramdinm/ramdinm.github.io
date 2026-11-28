@@ -195,20 +195,35 @@ blockquote, .callout {
   margin-bottom: 2.25rem;
 }
 
+/* Profile Photo */
 .profile-photo {
-  width: 175px;
+  width: 180px;
   height: auto;
-  border-radius: 10px;
-  box-shadow: var(--shadow);
-  border: 1px solid var(--border);
+  border-radius: 6px;       /* Use 50% instead if you prefer a circular photo */
   display: block;
-  flex-shrink: 0;
   margin-bottom: 1.5rem;
+}
+
+/* Optional: side-by-side bio layout (for Option B) */
+.profile-row {
+  display: flex;
+  gap: 1.75rem;
+  align-items: flex-start;
+  margin-bottom: 2rem;
 }
 
 .profile-row .profile-photo {
   margin-bottom: 0;
+  flex-shrink: 0;
 }
+
+/* Stack neatly on mobile screens */
+@media (max-width: 600px) {
+  .profile-row {
+    flex-direction: column;
+  }
+}
+
 
 /* Pill Links (for PDF, arXiv, Notes) */
 .pill {
