@@ -286,6 +286,75 @@ details p {
   color: var(--accent);
 }
 
+/* Back Link for Subpages */
+.back-link {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.88rem;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+/* Photo Gallery */
+.photo-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  margin-top: 2rem;
+}
+
+.photo-card {
+  margin: 0;
+  padding: 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.photo-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  transition: opacity 0.2s ease;
+}
+
+.photo-card a:hover img {
+  opacity: 0.94;
+}
+
+.photo-card figcaption {
+  padding: 0.9rem 0.25rem 0.2rem;
+}
+
+.photo-meta {
+  display: block;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.35rem;
+}
+
+.photo-card figcaption p {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+/* Optional Side-by-Side Layout (photo left, comment right) */
+.photo-card.photo-side {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 1.4rem;
+  align-items: center;
+}
+
+.photo-card.photo-side figcaption {
+  padding: 0.25rem 0.4rem 0.25rem 0;
+}
+
 @media (max-width: 640px) {
   body { font-size: 16px; }
   .container { padding: 0 1rem; }
@@ -296,4 +365,6 @@ details p {
     width: 150px;
     margin: 0.25rem 0 0.75rem 0.85rem;
   }
+  .photo-card { padding: 0.7rem; }
+  .photo-card.photo-side { grid-template-columns: 1fr; gap: 0.75rem; }
 }
