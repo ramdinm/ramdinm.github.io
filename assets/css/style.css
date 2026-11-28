@@ -212,18 +212,7 @@ h2 {
   clear: both;
 }
 
-/* Optional: side-by-side bio layout (for Option B) 
-.profile-row {
-  display: flex;
-  gap: 1.75rem;
-  align-items: flex-start;
-  margin-bottom: 2rem;
-}
-*/
-.profile-row .profile-photo {
-  margin-bottom: 0;
-  flex-shrink: 0;
-}
+
 
 /* Stack neatly on mobile screens */
 @media (max-width: 600px) {
