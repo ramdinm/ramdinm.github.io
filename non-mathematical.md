@@ -5,5 +5,4 @@ permalink: /non-mathematical/
 ---
 
 # Non-mathematical
-
-Add your non-mathematical writing, interests, photos, or links here.
+- [Photos](/non-mathematical/photos/) — A small collection of photographs and notes.
