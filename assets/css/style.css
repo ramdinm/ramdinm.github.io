@@ -1,9 +1,10 @@
 :root {
   --bg: #faf9f6;
+  --header-bg: #efece4;     /* Slightly deeper than the main page */
   --surface: #f2f0ea;
   --text: #1f2328;
   --muted: #5c636a;
-  --accent: #0f5c5c;        /* Deep Teal. Alternatives: #7c2d2d (Burgundy), #1e5631 (Forest), #234e70 (Slate) */
+  --accent: #0f5c5c;
   --accent-soft: rgba(15, 92, 92, 0.08);
   --border: #e5e2d9;
   --shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
@@ -11,6 +12,7 @@
 
 [data-theme="dark"] {
   --bg: #15171a;
+  --header-bg: #1e2228;     /* Slightly lighter than the main dark page */
   --surface: #1e2126;
   --text: #e6e8eb;
   --muted: #9aa1a9;
