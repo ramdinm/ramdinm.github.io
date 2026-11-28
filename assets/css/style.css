@@ -300,9 +300,8 @@ details p {
 @media (max-width: 640px) {
   body { font-size: 17px; }
   .profile-photo {
-    float: none;
-    display: block;
-    width: 150px;
-    margin: 0 0 1.25rem 0;
+    float: right;
+    width: 120px;                    /* Smaller so text has room to wrap beside it */
+    margin: 0.25rem 0 0.75rem 1rem;  /* Removes the 22% right margin on narrow screens */
   }
 }
