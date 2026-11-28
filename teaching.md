@@ -7,7 +7,8 @@ permalink: /teaching/
 # Teaching
 
 ## Recent
-- **Elementary Number Theory** - BMath  1st Year, 2023, 2024, 2025, 2026 · [Syllabus](https://www.isibang.ac.in/~adean/infsys/database/Bmath/ENT.html).
+- **Elementary Number Theory** - BMath  1st Year, 2023, 2024, 2025, 2026 · [Syllabus].(https://www.isibang.ac.in/~adean/infsys/database/Bmath/ENT.html).
+- **Algebraic Number Theory** - BMath 3rd Year/MMath 2nd Year, 2023, 2025 · [Syllabus](https://www.isibang.ac.in/~adean/infsys/database/MMath/E24ANT.html).
 - **Number Theory** - MMath 1st Year, 2024, 2026 · [Syllabus](https://www.isibang.ac.in/~adean/infsys/database/MMath/C10NT.html).
 
 ## Recent past
