@@ -8,7 +8,7 @@ Welcome to my home page. I am a mathematician at the Indian Statistical Institut
 <img src="/assets/images/photo.jpg" alt="Ramdin Mawia" class="profile-photo">
 
 - **Email:** ramdinm@isibang.ac.in
-- **CV:** [Download PDF](/assets/pdfs/cv.pdf)
+- **CV:** [Curriculum Vitae](/cv/)
 
 ## Lecture Notes
 
