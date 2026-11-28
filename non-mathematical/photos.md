@@ -34,7 +34,7 @@ A few photographs from places I have lived, visited, and wandered through, in no
     </a>
     <figcaption>
       <span class="photo-meta"> The many cats of Kolkata, 2019. </span>
-      <p>Did the cats belong to me, or I belonged to the cats?</p>
+      <p>Did the cats belong to me, or I belonged to the cats? Am I a cat, dreaming to be a human, or a human, dreaming to be a cat?</p>
     </figcaption>
   </figure>
 
