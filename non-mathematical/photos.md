@@ -64,6 +64,7 @@ A few photographs from places I have lived, visited, and wandered through, in no
     </a>
     <figcaption>
       <span class="photo-meta">Autumn, 2026.</span>
+      <p>Or was it winter?</p>
     </figcaption>
   </figure>
 
@@ -73,6 +74,7 @@ A few photographs from places I have lived, visited, and wandered through, in no
     </a>
     <figcaption>
       <span class="photo-meta">Rock, 2025.</span>
+      <p> But not thrash metal.</p>
     </figcaption>
   </figure>
 
