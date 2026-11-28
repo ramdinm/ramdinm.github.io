@@ -138,4 +138,24 @@ A few photographs from places I have lived, visited, and wandered through, in no
     </figcaption>
   </figure>
 
+   <figure class="photo-card photo-side">
+    <a href="/assets/images/sky2.jpg" target="_blank" rel="noopener">
+      <img src="/assets/images/sky2.jpg" alt="Short description of photo 1" loading="lazy">
+    </a>
+    <figcaption>
+      <span class="photo-meta">The Empyrean</span>
+      <p>The sky as I knew it.</p>
+    </figcaption>
+  </figure>
+
+   <figure class="photo-card photo-side">
+    <a href="/assets/images/IMG_20220207_075447.jpg" target="_blank" rel="noopener">
+      <img src="/assets/images/IMG_20220207_075447.jpg" alt="Short description of photo 1" loading="lazy">
+    </a>
+    <figcaption>
+      <span class="photo-meta">The Running Track, 2021.</span>
+      <p>You are how long you can run!</p>
+    </figcaption>
+  </figure>
+
 </div>
