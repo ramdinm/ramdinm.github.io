@@ -293,7 +293,7 @@ details p {
   li { overflow-wrap: anywhere; }
   .profile-photo {
     float: right;
-    width: 105px;
+    width: 150px;
     margin: 0.25rem 0 0.75rem 0.85rem;
   }
 }
