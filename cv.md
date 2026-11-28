@@ -13,9 +13,10 @@ permalink: /cv/
 ## Positions
 
 - **Present** — Indian Statistical Institute, Bangalore Centre.
-- **2021** — Visiting Faculty / Lecturer, Indian Statistical Institute, Kolkata.
-- **2012 – 2015** — *Moniteur* and *ATER* (*Attaché temporaire d'enseignement et de recherche*), Université Lille 1.
-<!-- Add or edit positions above as needed. -->
+- **2017--2021** — Visiting Scientist, Indian Statistical Institute, Kolkata.
+- **2015--2017** — Post-doctoral fellow, Harish-Chandra Research Institute, Allahabad.
+- **2012 – 2015** — PhD student, *Moniteur* and *ATER* (*Attaché temporaire d'enseignement et de recherche*), Université Lille 1.
+<!-- Add or edit positions above as needed. 
 
 ## Education
 
@@ -24,9 +25,11 @@ permalink: /cv/
 - **M.Sc. / M.Math** — Institution, Year.
 - **B.Sc. / B.Math** — Institution, Year.
 
+-->
+
 ## Research Interests
 
-Analytic and algebraic number theory.
+Analytic and algebraic number theory, automorphic forms/representations.
 
 ## Languages
 
