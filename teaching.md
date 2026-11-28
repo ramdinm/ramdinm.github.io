@@ -6,11 +6,15 @@ permalink: /teaching/
 
 # Teaching
 
-## Indian Statistical Institute (ISI), Bangalore
-- **Algebra II** — Semester, Year · [Syllabus / Notes](/assets/pdfs/algebra2.pdf)
-- **Algebra I** — Semester, Year
+## Recent
+- **Elementary Number Theory** - BMath  1st Year, 2023, 2024, 2025, 2026 · [Syllabus](https://www.isibang.ac.in/~adean/infsys/database/Bmath/ENT.html).
+- **Number Theory** - MMath 1st Year, 2024, 2026 · [Syllabus](https://www.isibang.ac.in/~adean/infsys/database/MMath/C10NT.html).
 
-## Past Courses
+## Recent past
+- **Algebra II** — Mmath 1st Year, 2022 · [Syllabus / Notes](https://www.isibang.ac.in/~adean/infsys/database/MMath/C9Alg2.html).
+- **Algebra I** — MMath 1st Year, 2021 · [Syllabus / Notes](https://www.isibang.ac.in/~adean/infsys/database/MMath/C3Alg1.html).
+
+## Past courses
 - **Elementary Representation Theory of Lie Groups and Lie Algebras** — NEHU (2020). During Lockdown 2020, I gave a series of lectures on elementary representation theory of Lie groups and Lie algebras, in the Department of Mathematics, North-Eastern Hill University. I heartily thank Prof. A. Tiken Singh for giving me the opportunity to teach this topic to his students. The brief outline of the course is given below.
 - **IACS** — I taught a course on Elementary Number Theory at the Indian Association for the Cultivation of Science, Kolkata.
 - [Metric Topology & Complex Analysis](/teaching/isi-mtca/) — ISI Kolkata (Spring 2021).
