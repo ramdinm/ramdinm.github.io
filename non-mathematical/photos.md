@@ -113,7 +113,7 @@ A few photographs from places I have lived, visited, and wandered through, in no
       <img src="/assets/images/chhum.jpg" alt="Short description of photo 1" loading="lazy">
     </a>
     <figcaption>
-      <span class="photo-meta">The Clouds Below, 2025</span>
+      <span class="photo-meta">The Clouds Below, 2022</span>
       <p>View from above.</p>
     </figcaption>
   </figure>
