@@ -11,7 +11,7 @@ You can find previous years' midsemestral & semestral question papers in the res
 - **Elementary Number Theory** - BMath  1st Year, 2023, 2024, 2025, 2026 · [Syllabus](https://www.isibang.ac.in/~adean/infsys/database/Bmath/ENT.html).
 - **Algebraic Number Theory** - BMath 3rd Year/MMath 2nd Year, 2023, 2025 · [Syllabus](https://www.isibang.ac.in/~adean/infsys/database/MMath/E24ANT.html).
 - **Number Theory** - MMath 1st Year, 2024, 2026 · [Syllabus](https://www.isibang.ac.in/~adean/infsys/database/MMath/C10NT.html).
-- **Algebra II** — Mmath 1st Year, 2022 · [Syllabus](https://www.isibang.ac.in/~adean/infsys/database/MMath/C9Alg2.html).
+- **Algebra II** — MMath 1st Year, 2022 · [Syllabus](https://www.isibang.ac.in/~adean/infsys/database/MMath/C9Alg2.html).
 - **Algebra I** — MMath 1st Year, 2021 · [Syllabus](https://www.isibang.ac.in/~adean/infsys/database/MMath/C3Alg1.html).
 
 ## Past courses
