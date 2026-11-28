@@ -48,9 +48,10 @@ body {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  background: color-mix(in srgb, var(--header-bg) 94%, transparent);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
   padding: 1rem 0;
   margin-bottom: 2.75rem;
 }
@@ -95,7 +96,7 @@ body {
 
 .site-nav a:hover {
   color: var(--text);
-  background: var(--surface);
+  background: color-mix(in srgb, var(--text) 7%, transparent);
 }
 
 .site-nav a.active {
@@ -106,28 +107,32 @@ body {
 
 /* Dark Mode Button */
 .theme-toggle {
-  background: transparent;
-  border: 1px solid var(--border);
-  color: var(--muted);
-  width: 32px;
-  height: 32px;
+  background: var(--bg);
+  border: 1px solid color-mix(in srgb, var(--text) 24%, transparent);
+  color: var(--text);
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.95rem;
-  transition: border-color 0.15s ease, color 0.15s ease;
+  font-size: 1.1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
 }
 
 .theme-toggle:hover {
   border-color: var(--accent);
   color: var(--accent);
+  background: var(--accent-soft);
+  transform: translateY(-1px);
 }
 
 .icon-sun { display: none; }
 [data-theme="dark"] .icon-sun { display: inline; }
 [data-theme="dark"] .icon-moon { display: none; }
+
 
 /* Typography */
 h1, h2, h3 {
