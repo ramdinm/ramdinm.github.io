@@ -10,20 +10,12 @@ permalink: /non-mathematical/photos/
 
 # Photos
 
-A few photographs from places I have lived, visited, and wandered through.
+A few photographs from places I have lived, visited, and wandered through, in no particular order.
 
 <div class="photo-gallery">
 
   <!-- Standard entry: photo above, short comment below (best for landscape photos) -->
-  <figure class="photo-card">
-    <a href="/assets/images/BTRiver.jpg" target="_blank" rel="noopener">
-      <img src="/assets/images/BTRiver.jpg" alt="Short description of photo 1" loading="lazy">
-    </a>
-    <figcaption>
-      <span class="photo-meta">BT River, 2018</span>
-      <p>A road-river.</p>
-    </figcaption>
-  </figure>
+ 
 
   <!-- Optional side-by-side entry: photo on the left, comment on the right (great for portrait photos) -->
   <figure class="photo-card photo-side">
@@ -81,6 +73,16 @@ A few photographs from places I have lived, visited, and wandered through.
     </a>
     <figcaption>
       <span class="photo-meta">Rock, 2025.</span>
+    </figcaption>
+  </figure>
+
+   <figure class="photo-card photo-side">
+    <a href="/assets/images/BTRiver.jpg" target="_blank" rel="noopener">
+      <img src="/assets/images/BTRiver.jpg" alt="Short description of photo 1" loading="lazy">
+    </a>
+    <figcaption>
+      <span class="photo-meta">BT River, 2018</span>
+      <p>A road-river.</p>
     </figcaption>
   </figure>
 
