@@ -194,7 +194,7 @@ blockquote, .callout {
 /* Profile Photo (floated right with text wrapping around) */
 .profile-photo {
   float: right;
-  width: 300px;
+  width: 250px;
   height: auto;
   margin: 0.25rem 25% 1rem 1.75rem;   /* top, right, bottom, left spacing */
   border-radius: 10px;
