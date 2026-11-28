@@ -89,8 +89,8 @@ A few photographs from places I have lived, visited, and wandered through, in no
   </figure>
 
     <figure class="photo-card photo-side">
-    <a href="/assets/images/statues.jpg" target="_blank" rel="noopener">
-      <img src="/assets/images/statues.jpg" alt="Short description of photo 1" loading="lazy">
+    <a href="/assets/images/rodin.jpg" target="_blank" rel="noopener">
+      <img src="/assets/images/rodin.jpg" alt="Short description of photo 1" loading="lazy">
     </a>
     <figcaption>
       <span class="photo-meta">Bourgeois, 2026</span>
