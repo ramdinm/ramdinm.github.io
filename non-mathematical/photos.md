@@ -108,4 +108,34 @@ A few photographs from places I have lived, visited, and wandered through, in no
     </figcaption>
   </figure>
 
+    <figure class="photo-card photo-side">
+    <a href="/assets/images/chhum.jpg" target="_blank" rel="noopener">
+      <img src="/assets/images/chhum.jpg" alt="Short description of photo 1" loading="lazy">
+    </a>
+    <figcaption>
+      <span class="photo-meta">The Clouds Below, 2025</span>
+      <p>View from above.</p>
+    </figcaption>
+  </figure>
+
+    <figure class="photo-card photo-side">
+    <a href="/assets/images/zawngtah.jpg" target="_blank" rel="noopener">
+      <img src="/assets/images/zawngtah.jpg" alt="Short description of photo 1" loading="lazy">
+    </a>
+    <figcaption>
+      <span class="photo-meta">Zawngṭah, 2025</span>
+      <p>The sacred tree.</p>
+    </figcaption>
+  </figure> 
+
+    <figure class="photo-card photo-side">
+    <a href="/assets/images/IMG_20230612_100649.jpg" target="_blank" rel="noopener">
+      <img src="/assets/images/IMG_20230612_100649.jpg" alt="Short description of photo 1" loading="lazy">
+    </a>
+    <figcaption>
+      <span class="photo-meta">Kawilun, 2022</span>
+      <p>Nothing to do with Kowloon.</p>
+    </figcaption>
+  </figure>
+
 </div>
