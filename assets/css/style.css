@@ -195,23 +195,31 @@ blockquote, .callout {
   margin-bottom: 2.25rem;
 }
 
-/* Profile Photo */
+
+/* Profile Photo (floated right with text wrapping around) */
 .profile-photo {
+  float: right;
   width: 180px;
   height: auto;
-  border-radius: 6px;       /* Use 50% instead if you prefer a circular photo */
-  display: block;
-  margin-bottom: 1.5rem;
+  margin: 0.25rem 0 1rem 1.75rem;   /* top, right, bottom, left spacing */
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
 }
 
-/* Optional: side-by-side bio layout (for Option B) */
+/* Keep section headings cleanly below the photo if your bio is short */
+h2 {
+  clear: both;
+}
+
+/* Optional: side-by-side bio layout (for Option B) 
 .profile-row {
   display: flex;
   gap: 1.75rem;
   align-items: flex-start;
   margin-bottom: 2rem;
 }
-
+*/
 .profile-row .profile-photo {
   margin-bottom: 0;
   flex-shrink: 0;
@@ -303,6 +311,10 @@ details p {
 
 @media (max-width: 640px) {
   body { font-size: 17px; }
-  .profile-row { flex-direction: column; gap: 1.25rem; }
-  .profile-photo { width: 145px; }
+  .profile-photo {
+    float: none;
+    display: block;
+    width: 150px;
+    margin: 0 0 1.25rem 0;
+  }
 }
