@@ -60,7 +60,7 @@ A small collection of websites, archives, and references I return to often.
 </ul>
 -->
 
-## Miscellaneous
+## From Mizoram
 
 <ul class="link-directory">
 
@@ -103,4 +103,35 @@ A small collection of websites, archives, and references I return to often.
 
 
   I will end the list here. There are too many interesting channels from Mizoram alone. The above are the ones I visit most often, not because they are the best of their kind, but rather because I have got used to them.
+</ul>
+
+## Miscellaneous
+<ul>
+<li>
+<div class="link-head">
+        <a href="https://www.youtube.com/watch?v=lhIyrANr42w" target="_blank" rel="noopener">Forging a Katana.</a>
+    <p>In case you ever need to forge one.</p>
+</div>
+</li>
+
+<li>
+<div class="link-head">
+        <a href="https://www.youtube.com/watch?v=aUw1_2xbYWM" target="_blank" rel="noopener">Papermaking from scratch.</a>
+    <p>Papermaking is a nontrivial corollary of tofu-making, probably not in the correct historical order.</p>
+</div>
+</li>
+
+  <li>
+<div class="link-head">
+        <a href="https://www.youtube.com/shorts/fSpNQGlScws" target="_blank" rel="noopener">French fries?</a>
+    <p>Deft handling of knife.</p>
+</div>
+</li>
+
+ <li>
+<div class="link-head">
+        <a href="https://www.youtube.com/watch?v=7EePjNxfkOg" target="_blank" rel="noopener">Teapot-making.</a>
+    <p>Long live "the process." </p>
+</div>
+</li>
 </ul>
