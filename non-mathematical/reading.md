@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Reading & Folktales
+title: Reading 
 permalink: /non-mathematical/reading/
 ---
 
