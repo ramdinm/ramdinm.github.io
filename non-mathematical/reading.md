@@ -12,7 +12,7 @@ permalink: /non-mathematical/reading/
 
 
 
-> Some day you will be old enough to start reading fairy tales again. --C.S. Lewis
+<!-- > Some day you will be old enough to start reading fairy tales again. --C.S. Lewis -->
 
 ## Folktales & Classical Collections
 
