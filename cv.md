@@ -37,5 +37,7 @@ Regarding languages, here are my self-evaluations of my fluency in the languages
    I can somewhat fluently but incorrectly speak Hindi; although I have to use it for most transactions in the market, my knowledge of Hindi is unlikely to improve anytime soon.
 6. **Chinese** <span class="cv-score">0.5 / 6</span>  
    My knowledge of Chinese is somewhat theoretical and impractical; I may understand some poetical terms, but the simpler and everyday expressions are not all familiar to me; it is however improving due to my interest in Chinese dramas.
-7. **Bangla** <span class="cv-score">0 / 6</span>  
+7. **Bangla** <span class="cv-score">0 / 6</span>
    When people speak Bangla, I can sometimes correctly guess the meaning, and I know a few very short expressions. However, this does not count as knowledge at all.
+8. **Kannada** <span class="cv-score">0.1 / 6</span>
+   Somewhat similar to my knowledge of Bangla -- I can sometimes <em>incorrectly</em> guess the meaning of what people say based on the few words that I recognise from their conversation.
