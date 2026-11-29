@@ -42,7 +42,7 @@ permalink: /non-mathematical/reading/
       </div>
       <a class="pill" href="https://en.wikipedia.org/wiki/Mizo_culture#Folklore" target="_blank" rel="noopener">Wikipedia ↗</a>
     </div>
-    <p>The essence of a perfect childhood in the mountains of Mizoram, where every mountain, every river and every singular geological formation has a folktale associated with it. For an example (out of myriad others), in this <a href="https://www.youtube.com/watch?v=bb2Av1JzTJY">YouTube video</a>, you will see two versions of the origin of Ṭamdil.</p>
+    <p>The essence of childhood in the mountains of Mizoram, where every mountain, every river, every lake and every singular geological formation has a folktale associated with it. For an example (out of myriad others), in this <a href="https://www.youtube.com/watch?v=bb2Av1JzTJY">YouTube video</a>, you will see two versions of the origin of Ṭamdil.</p>
   </article>
 
   <article class="tale-card">
