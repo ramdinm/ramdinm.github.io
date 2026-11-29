@@ -110,28 +110,29 @@ A small collection of websites, archives, and references I return to often.
 <li>
 <div class="link-head">
         <a href="https://www.youtube.com/watch?v=lhIyrANr42w" target="_blank" rel="noopener">Forging a Katana.</a>
-    <p>In case you ever need to forge one.</p>
 </div>
+    <p>In case you ever need to forge one.</p>
 </li>
 
 <li>
 <div class="link-head">
         <a href="https://www.youtube.com/watch?v=aUw1_2xbYWM" target="_blank" rel="noopener">Papermaking from scratch.</a>
-    <p>Papermaking is a nontrivial corollary of tofu-making, probably not in the correct historical order.</p>
 </div>
+      <p>Papermaking is a nontrivial corollary of tofu-making, probably not in the correct historical order.</p>
 </li>
 
   <li>
 <div class="link-head">
         <a href="https://www.youtube.com/shorts/fSpNQGlScws" target="_blank" rel="noopener">French fries?</a>
-    <p>Deft handling of knife.</p>
 </div>
+      <p>Deft handling of knife.</p>
 </li>
 
  <li>
 <div class="link-head">
         <a href="https://www.youtube.com/watch?v=7EePjNxfkOg" target="_blank" rel="noopener">Teapot-making.</a>
-    <p>Long live "the process." </p>
 </div>
+   <p>Long live "the process." </p>
+
 </li>
 </ul>
