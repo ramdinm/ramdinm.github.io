@@ -17,21 +17,28 @@ A small collection of websites, archives, and references I return to often.
 <ul class="link-directory">
   <li>
     <div class="link-head">
-      <a href="https://example.org" target="_blank" rel="noopener">Example Website Name</a>
-      <span class="link-domain">example.org</span>
+      <a href="http://atilf.atilf.fr/tlf.htm" target="_blank" rel="noopener">Trésor de la langue française informatisé</a>
     </div>
-    <p>A short one- or two-sentence description of what this site offers and why you find it useful.</p>
+    <p>A comprehensive dictionary of the French language.</p>
   </li>
 
   <li>
     <div class="link-head">
-      <a href="https://example.com" target="_blank" rel="noopener">Another Resource</a>
-      <span class="link-domain">example.com</span>
+      <a href="https://www.chinese-shortstories.com/index.htm" target="_blank" rel="noopener">Chinese short stories.</a>
     </div>
-    <p>Add a brief note here. You can omit the <code>&lt;span class="link-domain"&gt;</code> line whenever you prefer a simpler entry.</p>
+    <p>A curated collection of short stories in Chinese, with French translations.</p>
+  </li>
+
+ <li>
+    <div class="link-head">
+      <a href="http://wengu.tartarie.com/wg/wengu.php?l=intro" target="_blank" rel="noopener">Classical texts with translations.</a>
+    </div>
+    <p>The Analects, The Art of War, The Book of Zhuangzi etc, with complete translations into various languages.</p>
   </li>
 </ul>
 
+
+<!--
 ## Mathematics & Reference
 
 <ul class="link-directory">
@@ -43,15 +50,49 @@ A small collection of websites, archives, and references I return to often.
     <p>A short description of the archive, tool, or database.</p>
   </li>
 </ul>
+-->
 
 ## Miscellaneous
 
 <ul class="link-directory">
+
+ <li>
+    <div class="link-head">
+      <a href="https://www.youtube.com/@Zonet" target="_blank" rel="noopener">ZONET news channel</a>
+    </div>
+    <p>The main reliable source of news and documentaries about Mizoram.</p>
+  </li>
+
+ 
+   <li>
+    <div class="link-head">
+      <a href="https://www.youtube.com/@elohimchhakchhuak.9484" target="_blank" rel="noopener">Wild Mizoram.</a>
+    </div>
+    <p>Some adventure and wildlife videos from Mizoram.</p>
+  </li>
+
   <li>
     <div class="link-head">
-      <a href="https://example.net" target="_blank" rel="noopener">Something Interesting</a>
-      <span class="link-domain">example.net</span>
+      <a href="https://www.youtube.com/@ttzadeng" target="_blank" rel="noopener">Wildlife in Mizoram.</a>
     </div>
-    <p>A brief note on why this link is worth bookmarking.</p>
+    <p>Contains interesting videos of birds you thought were extinct from Mizoram by now, such as the hornbill. </p>
   </li>
+
+  
+  <li>
+    <div class="link-head">
+      <a href="https://www.youtube.com/@ramachhangteccbengtitlaitu1378/videos" target="_blank" rel="noopener">Rama Chhangte YouTube channel.</a>
+    </div>
+    <p>Interviews with people of various strange experiences. Not all should be believed, but overall interesting.</p>
+  </li>
+
+  <li>
+    <div class="link-head">
+      <a href="https://www.youtube.com/@PcHrasThuNgaihnawmHuang" target="_blank" rel="noopener">PC Hras channel.</a>
+    </div>
+    <p>It used to be mostly ghost and other ghastly stories, but now includes several features.</p>
+  </li>
+
+
+  I will end the list here. There are too many interesting channels from Mizoram alone. The above are the ones I visit most often.
 </ul>
