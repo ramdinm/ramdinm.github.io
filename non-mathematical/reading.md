@@ -102,6 +102,6 @@ permalink: /non-mathematical/reading/
 
 </div>
 
-## Beyond Folktales
+<!-- ## Beyond Folktales -->
 
-Use this section for any other reading habits you want to mention—for example, nineteenth-century French novels, essays, or anything else currently on your desk.
+
