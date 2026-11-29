@@ -10,9 +10,27 @@ permalink: /non-mathematical/reading/
 
 # Some personal favourites
 
+
+
 > Some day you will be old enough to start reading fairy tales again. --C.S. Lewis
 
 ## Folktales & Classical Collections
+
+<div class="epigraph-box">
+  <figure class="epigraph">
+    <blockquote>
+      Some day you will be old enough to start reading fairy tales again.
+    </blockquote>
+    <figcaption>— C. S. Lewis, <em>The Lion, the Witch and the Wardrobe</em></figcaption>
+  </figure>
+
+  <figure class="epigraph">
+    <blockquote>
+      Life itself is the most wonderful fairy tale.
+    </blockquote>
+    <figcaption>— Hans Christian Andersen</figcaption>
+  </figure>
+</div>
 
 <div class="tale-list">
 
@@ -35,7 +53,7 @@ permalink: /non-mathematical/reading/
       </div>
       <a class="pill" href="https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights" target="_blank" rel="noopener">Wikipedia ↗</a>
     </div>
-    <p>Add your thoughts on the <em>Nights</em>—for instance, the nested storytelling structure, favourite tales, or preferred translations.</p>
+    <p>If you haven't read it, don't think twice to grab a copy of Galland's or Burton's translation.</p>
   </article>
 
   <article class="tale-card">
@@ -46,7 +64,7 @@ permalink: /non-mathematical/reading/
       </div>
       <a class="pill" href="https://en.wikipedia.org/wiki/Charles_Perrault" target="_blank" rel="noopener">Wikipedia ↗</a>
     </div>
-    <p>Add your notes on Perrault's fairy tales, their wit and brevity, or reading them in French.</p>
+    <p>Witty little tales, in somewhat antiquated French.</p>
   </article>
 
   <article class="tale-card">
@@ -57,7 +75,7 @@ permalink: /non-mathematical/reading/
       </div>
       <a class="pill" href="https://en.wikipedia.org/wiki/Strange_Tales_from_a_Chinese_Studio" target="_blank" rel="noopener">Wikipedia ↗</a>
     </div>
-    <p>Add your thoughts on <em>Strange Tales from a Chinese Studio</em>—its fox spirits, scholars, and quiet satire.</p>
+    <p><em>Strange Tales from a Chinese Studio</em> - with its fox spirits, scholars, and quiet satire. Several partial translations are available in both English and French, but I don't know of a complete translation in any language.</p>
   </article>
 
   <article class="tale-card">
@@ -68,7 +86,7 @@ permalink: /non-mathematical/reading/
       </div>
       <a class="pill" href="https://en.wikipedia.org/wiki/Taiping_Guangji" target="_blank" rel="noopener">Wikipedia ↗</a>
     </div>
-    <p>Add your notes on this vast anthology of early Chinese tales, legends, and Tang <em>chuanqi</em> narratives.</p>
+    <p>A vast anthology of early Chinese tales, legends, and Tang <em>chuanqi</em> narratives. As of now, there is no complete translation in English or French, and I heard there is an ongoing attempt to translate the whole anthology into Hebrew. That does not bring it any closer to my table, but nevertheless, a few extracts are already good enough.</p>
   </article>
 
   <article class="tale-card">
@@ -79,7 +97,7 @@ permalink: /non-mathematical/reading/
       </div>
       <a class="pill" href="https://en.wikipedia.org/wiki/Brothers_Grimm" target="_blank" rel="noopener">Wikipedia ↗</a>
     </div>
-    <p>Add your thoughts on Jacob and Wilhelm Grimm's collection and how their tales compare with Perrault or other traditions.</p>
+    <p>Jacob and Wilhelm Grimm's collection. Widely available.</p>
   </article>
 
 </div>
