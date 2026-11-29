@@ -118,7 +118,7 @@ A small collection of websites, archives, and references I return to often.
 <div class="link-head">
         <a href="https://www.youtube.com/watch?v=aUw1_2xbYWM" target="_blank" rel="noopener">Papermaking from scratch.</a>
 </div>
-      <p>Papermaking is a nontrivial corollary of tofu-making, probably not in the correct historical order.</p>
+      <p>Papermaking is a corollary of tofu-making, probably not in the correct historical order.</p>
 </li>
 
   <li>
