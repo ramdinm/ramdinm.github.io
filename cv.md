@@ -25,19 +25,19 @@ Analytic and algebraic number theory, automorphic forms/representations.
 
 Regarding languages, here are my self-evaluations of my fluency in the languages I have indicated in my CV (on a scale of 6):
 
-1. **Mizo** <span class="cv-score">6 / 6</span>  
+1. **Mizo** <span class="cv-score">6 / 6</span><br>
    My mother tongue is Mizo.
-2. **English** <span class="cv-score">5 / 6</span>  
+2. **English** <span class="cv-score">5 / 6</span><br>
    I can read, write and converse in English at a professional level.
-3. **French** <span class="cv-score">4.5 / 6</span>  
+3. **French** <span class="cv-score">4.5 / 6</span><br>
    I am less fluent in French, but I continue to use it for reading novels (Balzac, Maupassant, Flaubert ...), mathematics, and more.
-4. **German** <span class="cv-score">2 / 6</span>  
+4. **German** <span class="cv-score">2 / 6</span><br>
    I can, and do, read mathematics textbooks in German, although some sentence patterns continue to confuse me. I have never tried to speak it.
-5. **Hindi** <span class="cv-score">0.5 / 6</span>  
+5. **Hindi** <span class="cv-score">0.5 / 6</span><br>
    I can somewhat fluently but incorrectly speak Hindi; although I have to use it for most transactions in the market, my knowledge of Hindi is unlikely to improve anytime soon.
-6. **Chinese** <span class="cv-score">0.5 / 6</span>  
+6. **Chinese** <span class="cv-score">0.5 / 6</span><br>
    My knowledge of Chinese is somewhat theoretical and impractical; I may understand some poetical terms, but the simpler and everyday expressions are not all familiar to me; it is however improving due to my interest in Chinese dramas.
-7. **Bangla** <span class="cv-score">0 / 6</span>
+7. **Bangla** <span class="cv-score">0 / 6</span><br>
    When people speak Bangla, I can sometimes correctly guess the meaning, and I know a few very short expressions. However, this does not count as knowledge at all.
-8. **Kannada** <span class="cv-score">0.1 / 6</span>
-Somewhat similar to my knowledge of Bangla -- I can sometimes <em>incorrectly</em> guess the meaning of what people say based on the few words that I recognise from their conversation.
+8. **Kannada** <span class="cv-score">0.1 / 6</span><br>
+   Somewhat similar to my knowledge of Bangla — I can sometimes *incorrectly* guess the meaning of what people say based on the few words that I recognise from their conversation.
