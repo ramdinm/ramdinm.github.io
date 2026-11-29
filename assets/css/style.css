@@ -477,7 +477,60 @@ details p {
   text-align: right;
 }
 
+/* Useful Links Directory */
+.link-directory {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 2rem;
+}
 
+.link-directory li {
+  margin: 0;
+  padding: 0.9rem 0.85rem;
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.15s ease;
+}
+
+.link-directory li:first-child {
+  border-top: 1px solid var(--border);
+}
+
+.link-directory li:hover {
+  background: var(--surface);
+}
+
+.link-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+}
+
+.link-head a {
+  font-weight: 600;
+  font-size: 1.04rem;
+}
+
+.link-head a::after {
+  content: " ↗";
+  font-size: 0.78em;
+  font-weight: 400;
+  opacity: 0.65;
+}
+
+.link-domain {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+
+.link-directory p {
+  margin: 0.3rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.58;
+  color: var(--text);
+}
 
 @media (max-width: 640px) {
   body { font-size: 16px; }
@@ -496,4 +549,6 @@ details p {
 
   .epigraph-box { padding: 1.25rem 1.2rem; }
   .epigraph blockquote { font-size: 1.03rem; }
+
+  .link-directory li { padding: 0.8rem 0.5rem; }
 }
