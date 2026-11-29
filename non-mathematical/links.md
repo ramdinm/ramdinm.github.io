@@ -125,7 +125,7 @@ A small collection of websites, archives, and references I return to often.
 <div class="link-head">
         <a href="https://www.youtube.com/shorts/fSpNQGlScws" target="_blank" rel="noopener">French fries?</a>
 </div>
-      <p>Here is *the* correct way to slice them.</p>
+      <p>Here is <em>the</em> correct way to slice them.</p>
 </li>
 
  <li>
