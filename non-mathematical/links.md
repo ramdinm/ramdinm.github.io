@@ -66,7 +66,7 @@ A small collection of websites, archives, and references I return to often.
 
  <li>
     <div class="link-head">
-      <a href="https://www.youtube.com/@Zonet" target="_blank" rel="noopener">ZONET news channel</a>
+      <a href="https://www.youtube.com/@Zonet" target="_blank" rel="noopener">ZONET channel.</a>
     </div>
     <p>The main reliable source of news and documentaries about Mizoram.</p>
   </li>
