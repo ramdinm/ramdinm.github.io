@@ -89,7 +89,7 @@ A small collection of websites, archives, and references I return to often.
   
   <li>
     <div class="link-head">
-      <a href="https://www.youtube.com/@ramachhangteccbengtitlaitu1378/videos" target="_blank" rel="noopener">Rama Chhangte YouTube channel.</a>
+      <a href="https://www.youtube.com/@ramachhangteccbengtitlaitu1378/videos" target="_blank" rel="noopener">Rama Chhangte channel.</a>
     </div>
     <p>Interviews with people of various strange experiences. Not all should be believed, but overall interesting.</p>
   </li>
