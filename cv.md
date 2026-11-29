@@ -40,5 +40,4 @@ Regarding languages, here are my self-evaluations of my fluency in the languages
 7. **Bangla** <span class="cv-score">0 / 6</span>
    When people speak Bangla, I can sometimes correctly guess the meaning, and I know a few very short expressions. However, this does not count as knowledge at all.
 8. **Kannada** <span class="cv-score">0.1 / 6</span>
-
 Somewhat similar to my knowledge of Bangla -- I can sometimes <em>incorrectly</em> guess the meaning of what people say based on the few words that I recognise from their conversation.
