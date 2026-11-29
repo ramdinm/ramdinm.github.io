@@ -15,11 +15,19 @@ A small collection of websites, archives, and references I return to often.
 ## Literature, Languages & Dictionaries
 
 <ul class="link-directory">
+ 
   <li>
     <div class="link-head">
       <a href="http://atilf.atilf.fr/tlf.htm" target="_blank" rel="noopener">Trésor de la langue française informatisé</a>
     </div>
     <p>A comprehensive dictionary of the French language.</p>
+  </li>
+
+   <li>
+    <div class="link-head">
+      <a href="https://www.youtube.com/@EnglishwithShraddhaKannada" target="_blank" rel="noopener">English with Shraddha Kannada.</a>
+    </div>
+    <p>Teaches English to Kannada speakers, but equally useful for learning Kannada via English.</p>
   </li>
 
   <li>
