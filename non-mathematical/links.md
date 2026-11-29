@@ -102,5 +102,5 @@ A small collection of websites, archives, and references I return to often.
   </li>
 
 
-  I will end the list here. There are too many interesting channels from Mizoram alone. The above are the ones I visit most often.
+  I will end the list here. There are too many interesting channels from Mizoram alone. The above are the ones I visit most often, not because they are the best of their kind, but rather because I have got used to them.
 </ul>
