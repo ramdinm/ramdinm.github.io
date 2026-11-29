@@ -43,6 +43,8 @@ permalink: /non-mathematical/reading/
       <a class="pill" href="https://en.wikipedia.org/wiki/Mizo_culture#Folklore" target="_blank" rel="noopener">Wikipedia ↗</a>
     </div>
     <p>The essence of childhood in the mountains of Mizoram, where every mountain, every river, every lake and every singular geological formation has a folktale associated with it. For an example (out of myriad others), in this <a href="https://www.youtube.com/watch?v=bb2Av1JzTJY">YouTube video</a>, you will see two versions of the origin of Ṭamdil.</p>
+
+    <p>Unfortunately, I haven't come across any good translation into English. Furthermore, most Mizo folktakes, with their archaic expressions and antiquated language, are impossible to translate accurately. Any translation, by definition, is absurd and meaningless. </p>
   </article>
 
   <article class="tale-card">
