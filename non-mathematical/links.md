@@ -18,7 +18,7 @@ A small collection of websites, archives, and references I return to often.
  
   <li>
     <div class="link-head">
-      <a href="http://atilf.atilf.fr/tlf.htm" target="_blank" rel="noopener">Trésor de la langue française informatisé</a>
+      <a href="http://atilf.atilf.fr/tlf.htm" target="_blank" rel="noopener">Trésor de la langue française informatisé.</a>
     </div>
     <p>A comprehensive dictionary of the French language.</p>
   </li>
