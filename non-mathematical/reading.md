@@ -8,9 +8,9 @@ permalink: /non-mathematical/reading/
   <a href="{{ '/non-mathematical/' | relative_url }}">← Back to Non-mathematical</a>
 </p>
 
-# Reading Habits & Folktales
+# Some personal favourites
 
-> Write a short opening note here about your reading habits in general—how you read, what draws you to traditional tales, or how you return to them alongside mathematics.
+> Some day you will be old enough to start reading fairy tales again. --C.S. Lewis
 
 ## Folktales & Classical Collections
 
@@ -24,7 +24,7 @@ permalink: /non-mathematical/reading/
       </div>
       <a class="pill" href="https://en.wikipedia.org/wiki/Mizo_culture#Folklore" target="_blank" rel="noopener">Wikipedia ↗</a>
     </div>
-    <p>Write here about your fondness for Mizo folktales—perhaps mentioning favourite stories or figures such as Chhurbura, Mauruangi, or Kungawrhi, and what makes these tales stay with you.</p>
+    <p>The essence of a perfect childhood in the mountains of Mizoram, where every mountain, every river and every singular geological formation has a folktale associated with it. For an example (out of myriad others), in this [YouTube video](https://www.youtube.com/watch?v=bb2Av1JzTJY), you will see two versions of the origin of Ṭamdil.</p>
   </article>
 
   <article class="tale-card">
