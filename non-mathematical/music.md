@@ -74,7 +74,7 @@ permalink: /non-mathematical/music/
           <!-- <a class="pill" href="https://www.youtube.com/watch?v=..." target="_blank" rel="noopener">Listen ↗</a> -->
         </div>
       </div>
-      <p>Add a short note on why you like Copland's setting of this Shaker melody.</p>
+      <p>The best ones are the simplest ones.</p>
     </div>
   </li>
 
