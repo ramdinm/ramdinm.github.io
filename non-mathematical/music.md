@@ -10,7 +10,7 @@ permalink: /non-mathematical/music/
 
 # Music
 
-> A brief opening note about what music means to you—whether as quiet company in the office or a way of returning to familiar places and moods.
+> We don't need extra time to play the good game that is listening to music.
 
 <div class="radio-card">
   <div class="radio-info">
@@ -28,31 +28,31 @@ permalink: /non-mathematical/music/
   <article class="genre-card genre-wide">
     <span class="genre-tag">Home &amp; Heritage</span>
     <h3>Mizo Classics &amp; Oldies</h3>
-    <p>Write a few lines here about the Mizo songs, singers, or eras you return to most often.</p>
+    <p>What is better than a soulful Mizo song? New artists have come in the thousands, but the ones from 1960s through 2000's are still the best to me.</p>
   </article>
 
   <article class="genre-card">
     <span class="genre-tag">Orchestral &amp; Instrumental</span>
     <h3>Western Classical</h3>
-    <p>Add your notes on favourite composers, instruments, or periods you enjoy listening to.</p>
+    <p>Whatever Classic FM provides me, is a good composer.</p>
   </article>
 
   <article class="genre-card">
     <span class="genre-tag">Acoustic &amp; Storytelling</span>
     <h3>Country Music</h3>
-    <p>Mention a few artists, eras, or songs that draw you to country music.</p>
+    <p>The only good music coming out of America.</p>
   </article>
 
   <article class="genre-card">
     <span class="genre-tag">Guitars &amp; Anthems</span>
     <h3>Rock Music</h3>
-    <p>Add a short note on the bands, albums, or styles of rock you like.</p>
+    <p>Perhaps a legacy of the British, although I like the continental ones as well.</p>
   </article>
 
   <article class="genre-card">
     <span class="genre-tag">East Asia</span>
     <h3>Mandarin Pop</h3>
-    <p>Mention favourite Mandopop singers, ballads, or drama soundtracks you enjoy.</p>
+    <p>Be it Zhao Lei or Dao Lang...</p>
   </article>
 
 </div>
