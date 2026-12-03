@@ -34,7 +34,7 @@ permalink: /non-mathematical/music/
   <article class="genre-card">
     <span class="genre-tag">Orchestral &amp; Instrumental</span>
     <h3>Western Classical</h3>
-    <p>Whatever Classic FM provides me, is a good composer.</p>
+    <p>Whoever Classic FM provides me on a given day, is a good composer.</p>
   </article>
 
   <article class="genre-card">
@@ -90,7 +90,7 @@ permalink: /non-mathematical/music/
           <a class="pill" href="https://en.wikipedia.org/wiki/Concierto_de_Aranjuez" target="_blank" rel="noopener">About ↗</a>
         </div>
       </div>
-      <p>Add a short note here—for instance, on the <em>Adagio</em> or a favourite guitarist's recording.</p>
+      <p>All is good here.</p>
     </div>
   </li>
 
@@ -106,7 +106,7 @@ permalink: /non-mathematical/music/
           <a class="pill" href="https://en.wikipedia.org/wiki/Twelve_Spanish_Dances" target="_blank" rel="noopener">About ↗</a>
         </div>
       </div>
-      <p>Add a short note on this piece (for example, No. 5 <em>Andaluza</em>, or a piano/guitar arrangement you love).</p>
+      <p>In particular No. 5 <em>Andaluza</em>.</p>
     </div>
   </li>
 
@@ -122,7 +122,7 @@ permalink: /non-mathematical/music/
           <a class="pill" href="https://en.wikipedia.org/wiki/English_Folk_Song_Suite" target="_blank" rel="noopener">About ↗</a>
         </div>
       </div>
-      <p>Add a short note on Vaughan Williams's suite and its folk melodies.</p>
+      <p>The folk melodies...</p>
     </div>
   </li>
 </ol>
