@@ -40,7 +40,7 @@ permalink: /non-mathematical/music/
   <article class="genre-card">
     <span class="genre-tag">Acoustic &amp; Storytelling</span>
     <h3>Country Music</h3>
-    <p>The only good music coming out of America.</p>
+    <p>The only good music coming out of America. I don't speak for anyone else.</p>
   </article>
 
   <article class="genre-card">
