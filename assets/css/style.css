@@ -532,6 +532,170 @@ details p {
   color: var(--text);
 }
 
+/* Music Page */
+.radio-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.25rem;
+  margin: 1.6rem 0 2.25rem;
+  padding: 1.25rem 1.45rem;
+  background: color-mix(in srgb, var(--accent) 6%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--border));
+  border-left: 3.5px solid var(--accent);
+  border-radius: 10px;
+}
+
+.radio-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.25rem;
+}
+
+.radio-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.radio-title {
+  margin: 0 0 0.25rem;
+  padding: 0;
+  border: none;
+  font-size: 1.22rem;
+}
+
+.radio-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.radio-btn {
+  flex-shrink: 0;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.82rem;
+  margin-left: 0;
+}
+
+/* Genre Grid (5 items: 1 full-width + 2x2) */
+.genre-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.05rem;
+  margin-top: 1.25rem;
+}
+
+.genre-card {
+  padding: 1.1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.genre-card.genre-wide {
+  grid-column: 1 / -1;
+  border-left: 3.5px solid var(--accent);
+}
+
+.genre-tag {
+  display: block;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.2rem;
+}
+
+.genre-card h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.12rem;
+}
+
+.genre-card p {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+
+/* Programme-Notes Piece List, 2026-12-03 */
+.piece-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 2rem;
+}
+
+.piece-item {
+  display: grid;
+  grid-template-columns: 2.2rem minmax(0, 1fr);
+  gap: 0.9rem;
+  align-items: start;
+  margin: 0;
+  padding: 1.1rem 0.4rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.piece-item:first-child {
+  border-top: 1px solid var(--border);
+}
+
+.piece-num {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--muted);
+  padding-top: 0.22rem;
+}
+
+.piece-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.6rem 1rem;
+  margin-bottom: 0.45rem;
+}
+
+.piece-title {
+  margin: 0;
+  font-size: 1.12rem;
+  line-height: 1.3;
+}
+
+.piece-composer {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: 0.1rem;
+}
+
+.piece-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.piece-links .pill {
+  margin-left: 0;
+}
+
+.piece-body p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
 @media (max-width: 640px) {
   body { font-size: 16px; }
   .container { padding: 0 1rem; }
@@ -551,4 +715,9 @@ details p {
   .epigraph blockquote { font-size: 1.03rem; }
 
   .link-directory li { padding: 0.8rem 0.5rem; }
+
+  .radio-card { flex-direction: column; align-items: flex-start; padding: 1.05rem 1.1rem; }
+  .genre-grid { grid-template-columns: 1fr; }
+  .piece-item { grid-template-columns: 1.7rem minmax(0, 1fr); gap: 0.6rem; }
+  .piece-head { flex-direction: column; gap: 0.45rem; }
 }
