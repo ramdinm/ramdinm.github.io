@@ -10,12 +10,15 @@ permalink: /cv/
 
 # Curriculum Vitae
 
-## Positions
+## Positions and education
 
-- **Since 2021** — Indian Statistical Institute, Bangalore Centre.
-- **2017--2021** — Visiting Scientist, Indian Statistical Institute, Kolkata.
-- **2015--2017** — Post-doctoral fellow, Harish-Chandra Research Institute, Allahabad.
-- **2012 – 2015** — PhD student, *Moniteur* and *ATER* (*Attaché temporaire d'enseignement et de recherche*), Université Lille 1.
+- **Assistant Professor** — Indian Statistical Institute, Bangalore Centre.
+- **Visiting scientist** — Indian Statistical Institute, Kolkata.
+- **Post-doctoral fellow** — Harish-Chandra Research Institute, Allahabad.
+- **PhD Student** —  *Moniteur* and *ATER* (*Attaché temporaire d'enseignement et de recherche*), Université Lille 1.
+- **Masters student** - North-Eastern Hill University, Shillong.
+- **Bachelors student** - Pachhunga University College, Aizawl.
+
 
 ## Research Interests
 
