@@ -12,12 +12,13 @@ permalink: /cv/
 
 ## Positions and education
 
-- **Assistant Professor** — Indian Statistical Institute, Bangalore Centre.
-- **Visiting scientist** — Indian Statistical Institute, Kolkata.
-- **Post-doctoral fellow** — Harish-Chandra Research Institute, Allahabad.
-- **PhD Student** —  *Moniteur* and *ATER* (*Attaché temporaire d'enseignement et de recherche*), Université Lille 1.
-- **Masters student** - North-Eastern Hill University, Shillong.
-- **Bachelors student** - Pachhunga University College, Aizawl.
+- **Assistant Professor** — Indian Statistical Institute, [Bangalore Centre](https://www.isibang.ac.in/~statmath/faculty.html).
+- **Post-doctoral visit** - Université Paris 13, [Paris](https://webusers.imj-prg.fr/~farrell.brumley/advising.html).
+- **Visiting scientist** — Indian Statistical Institute, [Kolkata](https://www.isical.ac.in/~statmath/).
+- **Post-doctoral fellow** — Harish-Chandra Research Institute, [Allahabad](https://www.hri.res.in/).
+- **PhD Student** —  *Moniteur* and *ATER* (*Attaché temporaire d'enseignement et de recherche*), Université Lille 1, [Lille](https://math.univ-lille.fr/).
+- **Masters student** - North-Eastern Hill University, [Shillong](https://nehu.ac.in/department/32/Mathematics-Department).
+- **Bachelors student** - Pachhunga University College, [Aizawl](https://pucollege.edu.in/departments/18).
 
 
 ## Research Interests
@@ -44,3 +45,7 @@ Regarding languages, here are my self-evaluations of my fluency in the languages
    When people speak Bangla, I can sometimes correctly guess the meaning, and I know a few very short expressions. However, this does not count as knowledge at all.
 8. **Kannada** <span class="cv-score">0.1 / 6</span><br>
    Somewhat similar to my knowledge of Bangla — I can sometimes *incorrectly* guess the meaning of what people say based on the few words that I recognise from their conversation.
+9. **Khasi** <span class="cv-score">0.1 / 6</span><br>
+  I can say "hi" or "hello," in Khasi, but I cannot guess what people say when they talk among themselves.
+
+
