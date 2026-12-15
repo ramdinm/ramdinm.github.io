@@ -696,6 +696,12 @@ details p {
   line-height: 1.6;
 }
 
+/* Small Caps 2026-12-15*/
+.sc {
+  font-variant-caps: small-caps;
+  letter-spacing: 0.03em;
+}
+
 @media (max-width: 640px) {
   body { font-size: 16px; }
   .container { padding: 0 1rem; }
